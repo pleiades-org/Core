@@ -1,6 +1,6 @@
 # Core
 
-Core is a keyboard-first launcher for Windows 10 and 11 (x64). Press **Alt+Space** to find an app, do a calculation, or run a shell command. Type `!` to browse tools such as the media player, volume mixer, and clipboard history.
+Core is a keyboard-first launcher for Windows 10 (version 1809 or later) and Windows 11 (x64). Press **Alt+Space** to find an app, do a calculation, or run a shell command. Type `!` to browse tools such as the media player, volume mixer, and clipboard history.
 
 [Download Core for Windows](https://github.com/pleiades-org/Core/releases/latest) · [Pleiades](https://www.pleiades.org.uk/)
 
@@ -8,8 +8,8 @@ Core is a keyboard-first launcher for Windows 10 and 11 (x64). Press **Alt+Space
 
 ## Install or upgrade
 
-- **New install** — Download `Core-Setup-0.2.5.exe` from the [Core Qt 0.2.5 release](https://github.com/pleiades-org/Core/releases/tag/v2.7.4). Setup includes the Qt runtime and installs for your Windows account. Windows may show an unknown-publisher prompt because the installer is unsigned.
-- **Portable** — Extract `Core-windows-x64-0.2.5.zip` from the same release. Open `Core/core-launcher.exe` and keep its adjacent files together.
+- **New install** — Download `Core-Setup-0.2.6.exe` from the [Core Qt 0.2.6 release](https://github.com/pleiades-org/Core/releases/tag/v0.2.6). Setup includes the Qt runtime and installs for your Windows account. Windows may show an unknown-publisher prompt because the installer is unsigned.
+- **Portable** — Extract `Core-windows-x64-0.2.6.zip` from the same release. Open `Core/core-launcher.exe` and keep its adjacent files together.
 - **Using original Core** — Update to **Core 2.7.4**, then choose **Switch to Core Qt** from the tray menu. Quit any running Qt copy before switching. Your existing launcher shortcut carries over, including the original **Ctrl+Alt+Space** default.
 
 The upgrade imports appearance, shortcuts, display and media preferences, compatible library entries, and history. Core keeps copies of the original settings and history in the Qt profile’s `legacy-v2` folder. You can also import from **Settings → Backup & data**. Spotify account sign-in and Spotify Connect volume belong to the original launcher. Qt uses Windows media sessions and audio controls.
@@ -39,6 +39,8 @@ Open `!term` and choose a shell. Its output stays in the launcher, and **↑** r
 <img src=".github/terminal.png" width="640" alt="Core’s terminal showing a PowerShell directory listing for an example project">
 
 ## Settings and updates
+
+Under **Settings → General → Bang prefix**, choose the punctuation that starts a tool, such as `@media` or `#mix`. Existing `!` shortcuts still work. Type `@taskbar` or `@start` and press **Enter** to focus the Windows taskbar or open Start.
 
 Press **Ctrl+,** or open **Settings** from the tray. Search the sidebar to find a setting. **Appearance** controls fonts, corners, window placement, and frosted glass. **Library** holds your quicklinks, aliases, and custom bangs. Choose **Save** to apply changes.
 
