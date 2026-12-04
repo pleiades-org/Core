@@ -8,8 +8,8 @@ Core is a keyboard-first launcher for Windows 10 (version 1809 or later) and Win
 
 ## Install or upgrade
 
-- **New install** — Download `Core-Setup-0.2.6.exe` from the [Core Qt 0.2.6 release](https://github.com/pleiades-org/Core/releases/tag/v0.2.6). Setup includes the Qt runtime and installs for your Windows account. Windows may show an unknown-publisher prompt because the installer is unsigned.
-- **Portable** — Extract `Core-windows-x64-0.2.6.zip` from the same release. Open `Core/core-launcher.exe` and keep its adjacent files together.
+- **New install** — Download `Core-Setup-0.2.7.exe` from the [Core Qt 0.2.7 release](https://github.com/pleiades-org/Core/releases/tag/v0.2.7). Setup includes the Qt runtime and installs for your Windows account. Windows may show an unknown-publisher prompt because the installer is unsigned.
+- **Portable** — Extract `Core-windows-x64-0.2.7.zip` from the same release. Open `Core/core-launcher.exe` and keep its adjacent files together.
 - **Using original Core** — Update to **Core 2.7.4**, then choose **Switch to Core Qt** from the tray menu. Quit any running Qt copy before switching. Your existing launcher shortcut carries over, including the original **Ctrl+Alt+Space** default.
 
 The upgrade imports appearance, shortcuts, display and media preferences, compatible library entries, and history. Core keeps copies of the original settings and history in the Qt profile’s `legacy-v2` folder. You can also import from **Settings → Backup & data**. Spotify account sign-in and Spotify Connect volume belong to the original launcher. Qt uses Windows media sessions and audio controls.
